@@ -21,7 +21,7 @@ class MainPageController extends GetxController {
   onClose() {
     super.onClose();
   }
-
+ 
   void changeIndex(int index) {
     selectedIndex.value = index;
   }
